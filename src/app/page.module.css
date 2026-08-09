@@ -74,9 +74,7 @@
 
 .who,
 .offer,
-.why,
 .steps,
-.guide,
 .faq,
 .quote,
 .cta {
@@ -85,12 +83,48 @@
 
 .whoInner,
 .offerGrid,
-.whyGrid,
 .stepsGrid,
-.guideGrid,
 .faqList {
   display: grid;
   gap: 1.25rem;
+}
+
+.heroNote {
+  margin-top: 0.75rem;
+  font-size: 0.95rem !important;
+  color: rgba(255, 255, 255, 0.72) !important;
+}
+
+.trustList {
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 1.5rem;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.trustList li {
+  position: relative;
+  padding-left: 1.35rem;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.trustList li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: var(--signal);
+}
+
+.faqClose {
+  margin: 1.75rem 0 0;
+  color: var(--muted);
+  max-width: 48ch;
 }
 
 .whoInner {
@@ -116,9 +150,7 @@
 }
 
 .offerItem,
-.whyItem,
 .step,
-.guideItem,
 .faqItem {
   background: rgba(255, 255, 255, 0.72);
   border: 1px solid rgba(7, 19, 31, 0.08);
@@ -127,16 +159,14 @@
 }
 
 .offerItem h3,
-.whyItem h3,
-.guideItem h3,
+.step h3,
 .faqItem h3 {
   font-size: 1.15rem;
   margin-bottom: 0.45rem;
 }
 
 .offerItem p,
-.whyItem p,
-.guideItem p,
+.step p,
 .faqItem p {
   color: var(--muted);
   margin: 0;
@@ -235,15 +265,7 @@
     grid-template-columns: repeat(3, 1fr);
   }
 
-  .whyGrid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
   .stepsGrid {
-    grid-template-columns: repeat(4, 1fr);
-  }
-
-  .guideGrid {
     grid-template-columns: repeat(3, 1fr);
   }
 

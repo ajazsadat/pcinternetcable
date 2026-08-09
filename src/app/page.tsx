@@ -7,77 +7,57 @@ import styles from "./page.module.css";
 const services = [
   {
     title: "Home Internet",
-    body: "From everyday browsing to multi-device households, we help you find fiber, cable, and fixed-wireless options that match how you actually use the web.",
+    body: "Steady, reliable internet for everyday streaming, browsing, and working from home. We’ll match you with a provider that fits.",
   },
   {
-    title: "TV & Entertainment",
-    body: "Look at cable packages and streaming bundles with clearer pricing so you can keep the channels you want without guessing at add-on costs.",
+    title: "Wireless Internet",
+    body: "No cable line? No problem. Compare wireless plans built for homes outside traditional coverage areas.",
   },
   {
-    title: "Mobile & Wireless",
-    body: "Compare phone plans, device deals, and port-in offers through authorized partners when you want home and mobile service in one conversation.",
+    title: "Business Internet",
+    body: "Keep your office, storefront, or team connected with plans sized for real business needs.",
   },
   {
-    title: "Voice Lines",
-    body: "Explore residential and business calling options, including multi-line setups, when a dedicated phone line still matters for your home or office.",
+    title: "Fiber Internet",
+    body: "Need serious bandwidth? Compare fiber speeds built for multiple devices, streaming, and heavy usage.",
   },
   {
-    title: "Connected Home Security",
-    body: "Review smart monitoring, cameras, and alert packages so protection and connectivity can be planned together — not as an afterthought.",
+    title: "TV Bundles",
+    body: "Skip the extra bill. Bundle internet and TV together and simplify your monthly statement.",
+  },
+  {
+    title: "Home Phone Service",
+    body: "Add dependable phone service alongside your internet — one call to set it all up.",
   },
 ];
 
-const reasons = [
-  {
-    title: "Local-first recommendations",
-    body: "Availability changes by address. We start with what can actually be installed where you live or work.",
-  },
-  {
-    title: "Clearer cost conversations",
-    body: "We walk through monthly rates, equipment, and common add-ons before you commit, so fewer surprises show up later.",
-  },
-  {
-    title: "Activation coordination",
-    body: "Once you choose a plan, we help move the order forward with the provider’s authorized process.",
-  },
-  {
-    title: "Provider-backed ordering",
-    body: "Orders go through verified partner channels — we are not inventing plans or billing you separately for service.",
-  },
-  {
-    title: "Coverage across the U.S.",
-    body: "Whether you are moving, upgrading, or shopping for a second location, we can check options in many markets nationwide.",
-  },
-  {
-    title: "No-pressure quotes",
-    body: "Ask questions, compare offers, and decide on your timeline. There is no purchase requirement to get help.",
-  },
+const trustPoints = [
+  "No Hidden Fees",
+  "Unbiased Comparisons",
+  "Fast, Friendly Support",
+  "Nationwide Availability",
 ];
 
 const faqs = [
   {
-    q: "Which internet providers can I find through your platform?",
-    a: `We partner with a network of licensed resellers, authorized retailers, and master-dealer distributors representing leading U.S. telecom and internet service brands. Availability and offers vary by ZIP code — enter your ZIP or call us at ${site.phoneDisplay} to view current plan options in your area.`,
+    q: "What happens after I submit the form?",
+    a: "We review your details and connect you with information on plans available for your address and selected service — real options based on what’s offered near you.",
   },
   {
-    q: "How can I qualify for special promotions or discounts?",
-    a: "Promotional eligibility is determined by each provider’s individual policies, location, and credit requirements. During your free consultation, our representatives will outline available promotions, qualifying terms, and applicable timelines — with absolutely no purchase obligation.",
+    q: "Are you an internet provider?",
+    a: `No. ${site.name} is operated by ${site.organization}, an independent reseller. We are not affiliated with any specific provider — your chosen provider handles installation, billing, and support.`,
   },
   {
-    q: "What does it mean to be an “authorized reseller” or “partner network”?",
-    a: "We are not the direct provider of internet, wireless, or cable services. Instead, we operate as an authorized reseller and licensed retailer for multiple carrier and service networks across the U.S. This means we’re approved to market, compare, and facilitate service orders through official partner and master-dealer programs — giving customers access to more plan options in one place.",
+    q: "Can I request more than one service?",
+    a: "Yes. If you’re interested in more than one service — like internet and TV — just note it in your message and we’ll include it in your request.",
   },
   {
-    q: "Are there any installation or equipment costs?",
-    a: "Any setup, equipment, or activation fees are determined by the selected provider and plan type. Before you proceed with any order, our team will clearly present all related costs, fees, and requirements as outlined by the provider.",
+    q: "Is the ZIP code required?",
+    a: "Yes. Your ZIP code helps us confirm which plans and providers are actually available at your address.",
   },
   {
-    q: "How is installation arranged once I select a plan?",
-    a: "Once you confirm your selection, our team coordinates the process with your chosen provider’s certified installation partner. Most installations are completed within 24–48 hours, depending on technician availability and local scheduling.",
-  },
-  {
-    q: "Who should I contact for support after installation?",
-    a: `After your service has been successfully activated, all technical support, billing, and account management are handled directly by your selected provider. However, you can always reach our support line at ${site.phoneDisplay} for general questions, plan guidance, or assistance connecting with your provider’s support team.`,
+    q: "Can I opt out after submitting?",
+    a: "Yes. You can opt out of calls, texts, or emails at any time by replying STOP or contacting us directly — opting out won’t affect any existing service with a provider.",
   },
 ];
 
@@ -97,43 +77,64 @@ export default function HomePage() {
         <div className={`container ${styles.heroContent}`}>
           <div className={`${styles.heroCopy} reveal`}>
             <h1 className={styles.brandLockup}>PC Internet Cable</h1>
-            <p className={styles.heroHeadline}>
-              Better home and business connections start with the right plan
-            </p>
+            <p className={styles.heroHeadline}>Smarter Internet Deals Start Right Here</p>
             <p>
-              Shopping for internet or TV should not feel like decoding fine print. Our specialists
-              help you check what is available at your address, compare practical options, and get
-              set up with a licensed provider.
+              We help you compare internet, TV, and bundle plans from leading providers in your area
+              — so you get the right plan without the runaround.
+            </p>
+            <p className={styles.heroNote}>
+              {site.name} is operated by {site.organization}, an independent reseller.
             </p>
             <div className={`${styles.ctaGroup} reveal reveal-delay-1`}>
               <a className="btn btn-primary" href={`tel:${site.phoneTel}`}>
                 Call {site.phoneDisplay}
               </a>
               <a className="btn btn-secondary" href="#request-quote">
-                Request a Free Quote
+                Get A Quote
               </a>
             </div>
           </div>
         </div>
       </section>
 
-      <section className={`section ${styles.who}`}>
+      <section className={`section ${styles.offer}`} id="services">
+        <div className="container">
+          <div className="section-head">
+            <p className="eyebrow">Latest service</p>
+            <h2>Find the Right Plan, Faster</h2>
+          </div>
+          <div className={styles.offerGrid}>
+            {services.map((item) => (
+              <article key={item.title} className={styles.offerItem}>
+                <h3>{item.title}</h3>
+                <p>{item.body}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className={`section ${styles.who}`} id="about">
         <div className={`container ${styles.whoInner}`}>
           <div className={styles.whoCopy}>
-            <p className="eyebrow">About PC Internet Cable</p>
-            <h2>A simpler way to choose connectivity</h2>
+            <p className="eyebrow">About us</p>
+            <h2>We’re Making Internet Shopping Simple</h2>
             <p>
-              {site.organization} runs PC Internet Cable as an independent authorized reseller. That
-              means we help households and businesses evaluate service options — then facilitate
-              ordering through official partner programs.
+              {site.name} is operated by {site.organization}, an independent reseller. We help
+              households and businesses compare internet, TV, and bundle plans from leading
+              providers — so you can find the right fit without the runaround.
             </p>
             <p>
-              We do not build networks, send technicians from our own crew, or bill your monthly
-              service. The licensed carrier you select handles delivery, billing, and ongoing account
-              support.
+              We don’t own or operate any network; your chosen provider handles installation,
+              billing, and support.
             </p>
+            <ul className={styles.trustList}>
+              {trustPoints.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
             <Link className="btn btn-outline" href="/about">
-              Read our story
+              Learn more about us
             </Link>
           </div>
           <div className={styles.whoVisual}>
@@ -147,60 +148,47 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className={`section ${styles.offer}`}>
+      <section className={`section ${styles.cta}`}>
         <div className="container">
-          <div className="section-head">
-            <p className="eyebrow">Services we help with</p>
-            <h2>One conversation for the connections you need</h2>
-            <p>
-              Tell us how your household or business uses the internet, and we will help you sort
-              through realistic plan types — without pushing a single brand.
-            </p>
-          </div>
-          <div className={styles.offerGrid}>
-            {services.map((item) => (
-              <article key={item.title} className={styles.offerItem}>
-                <h3>{item.title}</h3>
-                <p>{item.body}</p>
-              </article>
-            ))}
+          <div className={styles.ctaBand}>
+            <div>
+              <h2>Ready to Compare Your Options?</h2>
+              <p>
+                Call us today and we’ll walk you through what’s available in your area — no
+                obligation, no pressure.
+              </p>
+            </div>
+            <div className={styles.ctaActions}>
+              <a className="btn btn-primary" href={`tel:${site.phoneTel}`}>
+                Call {site.phoneDisplay}
+              </a>
+              <a className="btn btn-secondary" href="#request-quote">
+                Get A Quote
+              </a>
+            </div>
           </div>
         </div>
       </section>
 
-      <section className={`section ${styles.why}`}>
+      <section className={`section ${styles.steps}`} id="how-it-works">
         <div className="container">
           <div className="section-head">
-            <p className="eyebrow">Why people call us</p>
-            <h2>Practical help from first quote to go-live</h2>
-            <p>
-              Our job is to reduce confusion — availability, pricing language, and next steps —
-              so you can decide with confidence.
-            </p>
-          </div>
-          <div className={styles.whyGrid}>
-            {reasons.map((item) => (
-              <article key={item.title} className={styles.whyItem}>
-                <h3>{item.title}</h3>
-                <p>{item.body}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className={`section ${styles.steps}`}>
-        <div className="container">
-          <div className="section-head">
-            <p className="eyebrow">Simple process</p>
-            <h2>From ZIP code to connected — without the runaround</h2>
+            <p className="eyebrow">Work process</p>
+            <h2>Our Working Process</h2>
           </div>
           <div className={styles.stepsGrid}>
             {[
-              ["01", "Share your address", "We verify which services can reach your location."],
-              ["02", "Review your options", "Compare speeds, packages, and common fees side by side."],
-              ["03", "Pick your plan", "Choose what fits your usage and budget — no rush."],
-              ["04", "We help activate", "Our team coordinates ordering with the licensed provider."],
+              ["01", "Call Us", "Speak with our team about internet and TV options available in your area."],
+              [
+                "02",
+                "Check Availability",
+                "We confirm what’s offered at your address while you’re on the call.",
+              ],
+              [
+                "03",
+                "Connect & Save",
+                "We connect you directly with the provider that fits your needs best.",
+              ],
             ].map(([num, title, body]) => (
               <article key={num} className={styles.step}>
                 <span className={styles.stepNumber}>{num}</span>
@@ -212,62 +200,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className={`section ${styles.guide}`}>
-        <div className="container">
-          <div className="section-head">
-            <p className="eyebrow">Buying tips</p>
-            <h2>What to weigh before you switch providers</h2>
-          </div>
-          <div className={styles.guideGrid}>
-            <article className={styles.guideItem}>
-              <h3>Match speed to real usage</h3>
-              <p>
-                Think about remote work, 4K streaming, gaming, and how many devices stay online at
-                once. Upload speed matters just as much as download for video calls and cloud tools.
-              </p>
-            </article>
-            <article className={styles.guideItem}>
-              <h3>Read past the intro rate</h3>
-              <p>
-                Promotions can look great for a few months. Ask what the standard rate becomes later,
-                and whether equipment rentals are included or billed separately.
-              </p>
-            </article>
-            <article className={styles.guideItem}>
-              <h3>Budget for the full picture</h3>
-              <p>
-                Installation, taxes, surcharges, and early-termination rules can change the true
-                monthly cost. We help surface those details before you place an order.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section className={`section ${styles.faq}`}>
-        <div className="container">
-          <div className="section-head">
-            <p className="eyebrow">FAQs</p>
-            <h2>Common questions before you get started</h2>
-          </div>
-          <div className={styles.faqList}>
-            {faqs.map((item) => (
-              <article key={item.q} className={styles.faqItem}>
-                <h3>{item.q}</h3>
-                <p>{item.a}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section className={`section ${styles.quote}`} id="request-quote">
         <div className={`container ${styles.quoteInner}`}>
           <div className={styles.quoteCopy}>
-            <p className="eyebrow">Request a quote</p>
-            <h2>Tell us where you need service</h2>
+            <p className="eyebrow">Get a quote</p>
+            <h2>Get A Quote</h2>
             <p>
-              Share a few details and we will follow up with options available near you. Prefer to
+              Share a few details and we’ll follow up with options available near you. Prefer to
               talk now? Call {site.phoneDisplay} or visit our{" "}
               <Link href="/live-agent">live agent</Link> page.
             </p>
@@ -283,25 +222,23 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className={`section ${styles.cta}`}>
+      <section className={`section ${styles.faq}`}>
         <div className="container">
-          <div className={styles.ctaBand}>
-            <div>
-              <h2>Ready when you are</h2>
-              <p>
-                Whether you are upgrading a slow connection or setting up service at a new address,
-                PC Internet Cable is here to help you compare and activate with clarity.
-              </p>
-            </div>
-            <div className={styles.ctaActions}>
-              <a className="btn btn-primary" href={`tel:${site.phoneTel}`}>
-                Call {site.phoneDisplay}
-              </a>
-              <Link className="btn btn-secondary" href="/contact">
-                Contact Us
-              </Link>
-            </div>
+          <div className="section-head">
+            <p className="eyebrow">FAQs</p>
+            <h2>Frequently Asked Questions</h2>
           </div>
+          <div className={styles.faqList}>
+            {faqs.map((item) => (
+              <article key={item.q} className={styles.faqItem}>
+                <h3>{item.q}</h3>
+                <p>{item.a}</p>
+              </article>
+            ))}
+          </div>
+          <p className={styles.faqClose}>
+            Call us and we’ll help you find the right plan — no pressure, no obligation.
+          </p>
         </div>
       </section>
     </>

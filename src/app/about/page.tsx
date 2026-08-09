@@ -15,8 +15,8 @@ export default function AboutPage() {
     <>
       <PageHero
         eyebrow="About us"
-        title="Built to make choosing service less confusing"
-        description={`${site.organization} operates PC Internet Cable so households and businesses can compare connectivity options with clearer guidance — then activate through licensed providers.`}
+        title="We’re Making Internet Shopping Simple"
+        description={`${site.name} is operated by ${site.organization}, an independent reseller. We help households and businesses compare internet, TV, and bundle plans from leading providers — so you can find the right fit without the runaround.`}
       />
 
       <section className="section">
@@ -24,21 +24,20 @@ export default function AboutPage() {
           <div className="prose">
             <h2>What we stand for</h2>
             <p>
-              Most people do not want a dozen browser tabs open just to understand internet pricing.
-              PC Internet Cable exists to give you a steadier starting point: check what can reach
-              your address, talk through plan types, and move forward when you are ready.
+              Shopping for internet should not feel like a maze of fine print. {site.name} gives you
+              a clearer starting point: check what can reach your address, compare practical options,
+              and move forward when you are ready.
             </p>
             <p>
-              We focus on practical matches — location, household usage, and budget — rather than
+              We focus on matches that fit location, household usage, and budget — rather than
               promoting one carrier for every situation.
             </p>
 
             <h2>Who runs this site</h2>
             <p>
-              {site.organization} (d/b/a {site.domain}) is an independent authorized sales partner
-              and reseller. We are not owned, operated, or controlled by any ISP or wireless carrier.
-              Service delivery, billing, and technical support remain with the licensed provider you
-              select.
+              {site.name} is operated by {site.organization}, an independent reseller. We are not
+              owned, operated, or controlled by any ISP or wireless carrier. We don’t own or operate
+              any network; your chosen provider handles installation, billing, and support.
             </p>
             <p>
               When a qualifying order is placed through our team or partner programs, we may receive
