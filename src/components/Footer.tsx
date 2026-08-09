@@ -9,9 +9,8 @@ export default function Footer() {
         <div>
           <p className={styles.brand}>PC Internet Cable</p>
           <p className={styles.copy}>
-            {site.organization} (d/b/a {site.domain}) is an independent authorized reseller helping
-            households and businesses compare and activate broadband, TV, wireless, and related
-            services.
+            {site.name} is operated by {site.organization}, an independent reseller that helps
+            households and businesses compare internet, TV, and bundle plans from leading providers.
           </p>
         </div>
 
@@ -23,6 +22,12 @@ export default function Footer() {
             </li>
             <li>
               <Link href="/about">About</Link>
+            </li>
+            <li>
+              <Link href="/#services">Services</Link>
+            </li>
+            <li>
+              <Link href="/#how-it-works">How It Works</Link>
             </li>
             <li>
               <Link href="/live-agent">Live Agent</Link>
@@ -43,16 +48,19 @@ export default function Footer() {
               <Link href="/terms-conditions">Terms &amp; Conditions</Link>
             </li>
             <li>
-              <Link href="/reseller-disclosure">Reseller Disclosure</Link>
+              <Link href="/refund-policy">Billing &amp; Refund Policy</Link>
+            </li>
+            <li>
+              <Link href="/disclaimer">Disclaimer</Link>
             </li>
             <li>
               <Link href="/cookie-policy">Cookie Policy</Link>
             </li>
             <li>
-              <Link href="/fees-disclosures">Fees &amp; Disclosures</Link>
+              <Link href="/reseller-disclosure">Reseller Disclosure</Link>
             </li>
             <li>
-              <a href="#disclaimer">Disclaimer</a>
+              <Link href="/fees-disclosures">Fees &amp; Disclosures</Link>
             </li>
           </ul>
         </div>
@@ -77,8 +85,8 @@ export default function Footer() {
           © {new Date().getFullYear()} {site.organization}. All rights reserved.
         </p>
         <p>
-          We are not an internet service provider and do not own or operate network infrastructure.
-          Services are fulfilled and billed by licensed carriers.
+          We do not own, operate, or provide telecommunications, internet, or TV services. All
+          services are fulfilled and billed by licensed third-party providers.
         </p>
       </div>
     </footer>

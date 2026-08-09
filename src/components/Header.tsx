@@ -22,9 +22,9 @@ export default function Header() {
       <div className={styles.disclaimerBar} role="note">
         <div className={`container ${styles.disclaimerInner}`}>
           <p>
-            <strong>Disclaimer:</strong> {site.organization} (d/b/a {site.domain}) is an
-            independent comparison platform. We do not directly sell, install, or manage Internet
-            or TV services. All services are fulfilled and billed by licensed carriers.
+            <strong>Disclaimer:</strong> {site.name} is operated by {site.organization}, an
+            independent reseller. We do not provide, install, or bill for internet or TV services.
+            All services are fulfilled and billed by licensed third-party providers.
           </p>
         </div>
       </div>

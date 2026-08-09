@@ -141,11 +141,23 @@ export default function ContactForm({ compact = false }: Props) {
           </div>
 
           <fieldset disabled={pending}>
-            <legend>Packages of interest</legend>
+            <legend>Select service</legend>
             <div className={styles.checks}>
-              {["Fiber", "Cable", "Wireless", "Landline", "TV"].map((item) => (
+              {[
+                "Home Internet",
+                "Wireless Internet",
+                "Business Internet",
+                "Fiber Internet",
+                "TV Bundles",
+                "Home Phone Service",
+              ].map((item) => (
                 <label key={item} className={styles.check}>
-                  <input type="checkbox" name="packages" value={item} defaultChecked={item === "Fiber"} />
+                  <input
+                    type="checkbox"
+                    name="packages"
+                    value={item}
+                    defaultChecked={item === "Home Internet"}
+                  />
                   {item}
                 </label>
               ))}
@@ -157,10 +169,12 @@ export default function ContactForm({ compact = false }: Props) {
       <label className={styles.consent}>
         <input type="checkbox" name="consent" required disabled={pending} />
         <span>
-          I agree to the terms &amp; conditions and{" "}
-          <a href="/privacy-policy">privacy policy</a> provided by PC Internet Cable.
-          By providing my phone number, I agree to receive text messages and calls from
-          PC Internet Cable / {site.organization}. Consent is not a condition of purchase.
+          By checking this box, I agree to receive calls, texts, and emails — including by
+          autodialer or prerecorded message — about service options from {site.name} (operated by{" "}
+          {site.organization}), providers, and marketing partners. Consent is not required to
+          purchase. Message and data rates may apply. Reply STOP to opt out at any time. See our{" "}
+          <a href="/privacy-policy">privacy policy</a> and{" "}
+          <a href="/terms-conditions">terms &amp; conditions</a>.
         </span>
       </label>
 
