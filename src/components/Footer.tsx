@@ -30,6 +30,12 @@ export default function Footer() {
               <Link href="/#how-it-works">How It Works</Link>
             </li>
             <li>
+              <Link href="/xfinity-internet">Xfinity Internet</Link>
+            </li>
+            <li>
+              <Link href="/spectrum-internet">Spectrum Internet®</Link>
+            </li>
+            <li>
               <Link href="/live-agent">Live Agent</Link>
             </li>
             <li>

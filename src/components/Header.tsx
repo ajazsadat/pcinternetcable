@@ -8,6 +8,8 @@ import styles from "./Header.module.css";
 
 const links = [
   { href: "/", label: "Home" },
+  { href: "/xfinity-internet", label: "Xfinity" },
+  { href: "/spectrum-internet", label: "Spectrum" },
   { href: "/about", label: "About" },
   { href: "/live-agent", label: "Live Agent" },
   { href: "/contact", label: "Contact" },
