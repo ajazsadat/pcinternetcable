@@ -1,6 +1,5 @@
 .header {
-  position: fixed;
-  inset: 0 0 auto;
+  position: relative;
   z-index: 50;
   background: rgba(247, 251, 253, 0.92);
   backdrop-filter: blur(14px);
