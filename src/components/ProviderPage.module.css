@@ -464,3 +464,135 @@
     padding: 2.8rem;
   }
 }
+
+/* Review Section */
+.reviewSection {
+  background: #f7f7f7;
+  border-top: 1px solid rgba(17, 17, 17, 0.1);
+  border-bottom: 1px solid rgba(17, 17, 17, 0.1);
+}
+
+.reviewEyebrow {
+  color: #141414;
+}
+
+.highlightGrid {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.highlightCard {
+  background: #ffffff;
+  border: 1px solid rgba(17, 17, 17, 0.12);
+  border-radius: 14px;
+  padding: 1.25rem;
+}
+
+.highlightLabel {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #525252;
+}
+
+.highlightValue {
+  display: block;
+  margin-top: 0.35rem;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #111111;
+}
+
+.highlightCard p {
+  margin: 0.4rem 0 0;
+  font-size: 0.85rem;
+  color: #525252;
+}
+
+.prosConsGrid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.prosConsCard {
+  background: #ffffff;
+  border: 1px solid rgba(17, 17, 17, 0.12);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.prosConsCard h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.85rem;
+}
+
+.prosConsCard ul {
+  margin: 0;
+  padding-left: 1.15rem;
+  color: #262626;
+  display: grid;
+  gap: 0.55rem;
+  font-size: 0.95rem;
+}
+
+@media (min-width: 768px) {
+  .highlightGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .prosConsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Spectrum Blue Theme */
+.blueTheme .dealsPhone,
+.blueTheme .badge,
+.blueTheme .planCta {
+  background: #0052a3;
+}
+
+.blueTheme .dealsPhone:hover,
+.blueTheme .planCta:hover {
+  background: #003d7a;
+}
+
+.blueTheme .heroCard,
+.blueTheme .ctaBand {
+  background: linear-gradient(135deg, #0b2545 0%, #134074 55%, #0052a3 100%);
+}
+
+.blueTheme .heroBtn {
+  color: #0b2545;
+}
+
+.blueTheme .planFeatured {
+  border-color: #0052a3;
+}
+
+.blueTheme .planCard li::before {
+  background: #0066cc;
+}
+
+.blueTheme .reviewSection,
+.blueTheme .services {
+  background: #f0f6fc;
+}
+
+.blueTheme .reviewEyebrow,
+.blueTheme .highlightLabel,
+.blueTheme .faq summary::after {
+  color: #0052a3;
+}
+
+.blueTheme .stickyCta {
+  background: #0b2545;
+}
+
+.blueTheme .disclosures {
+  background: #091d3a;
+}
