@@ -30,7 +30,16 @@ export type Faq = {
   a: string;
 };
 
+export type ReviewSection = {
+  title: string;
+  summary: string;
+  highlights?: { label: string; value: string; note: string }[];
+  pros?: string[];
+  cons?: string[];
+};
+
 type Props = {
+  theme?: "dark" | "blue";
   providerName: string;
   heroTitle: string;
   heroSubtitle: string;
@@ -39,6 +48,7 @@ type Props = {
   heroHighlight: string;
   heroNote: string;
   sections: PlanSection[];
+  reviewSection?: ReviewSection;
   services?: {
     title: string;
     intro: string;
@@ -57,6 +67,7 @@ function PhoneIcon({ className }: { className?: string }) {
 }
 
 export default function ProviderPage({
+  theme = "dark",
   providerName,
   heroTitle,
   heroSubtitle,
@@ -65,12 +76,13 @@ export default function ProviderPage({
   heroHighlight,
   heroNote,
   sections,
+  reviewSection,
   services,
   faqs,
   disclaimers,
 }: Props) {
   return (
-    <div className={styles.page}>
+    <div className={`${styles.page} ${theme === "blue" ? styles.blueTheme : ""}`}>
       {/* Mobile / Top Provider Deals Strip */}
       <div className={styles.dealsBar}>
         <div className={`container ${styles.dealsBarInner}`}>
@@ -144,6 +156,55 @@ export default function ProviderPage({
           </div>
         </section>
       ))}
+
+      {reviewSection ? (
+        <section className={`section ${styles.reviewSection}`}>
+          <div className="container">
+            <div className="section-head">
+              <p className={`eyebrow ${styles.reviewEyebrow}`}>Independent Overview &amp; Review</p>
+              <h2>{reviewSection.title}</h2>
+              <p>{reviewSection.summary}</p>
+            </div>
+
+            {reviewSection.highlights ? (
+              <div className={styles.highlightGrid}>
+                {reviewSection.highlights.map((h) => (
+                  <div key={h.label} className={styles.highlightCard}>
+                    <span className={styles.highlightLabel}>{h.label}</span>
+                    <strong className={styles.highlightValue}>{h.value}</strong>
+                    <p>{h.note}</p>
+                  </div>
+                ))}
+              </div>
+            ) : null}
+
+            {reviewSection.pros || reviewSection.cons ? (
+              <div className={styles.prosConsGrid}>
+                {reviewSection.pros ? (
+                  <div className={styles.prosConsCard}>
+                    <h3>What Stands Out</h3>
+                    <ul>
+                      {reviewSection.pros.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
+                {reviewSection.cons ? (
+                  <div className={styles.prosConsCard}>
+                    <h3>Things to Keep in Mind</h3>
+                    <ul>
+                      {reviewSection.cons.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
+              </div>
+            ) : null}
+          </div>
+        </section>
+      ) : null}
 
       {services ? (
         <section className={`section ${styles.services}`}>

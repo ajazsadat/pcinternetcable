@@ -10,13 +10,52 @@ export const metadata: Metadata = {
 export default function SpectrumInternetPage() {
   return (
     <ProviderPage
+      theme="blue"
       providerName="Spectrum"
-      heroTitle="Spectrum Internet® Plans"
+      heroTitle="Spectrum Internet® Plans: Speeds, Review & Bundles"
       heroSubtitle="Spectrum Fiber-Powered Internet®"
       heroStartingPrice="$30 /Mo."
       heroText="Fast and reliable Spectrum Fiber-Powered Internet® with no data caps, no contracts, and a free Internet modem."
       heroHighlight="No Data Caps. No Contracts. Free Internet Modem Included."
       heroNote={`${site.name} is an independent marketing company operated by ${site.organization}. We are not owned, operated, or controlled by Spectrum.`}
+      reviewSection={{
+        title: "Spectrum Internet® & Bundles Review",
+        summary:
+          "Spectrum combines fiber-optic backbone technology with an advanced HFC network to deliver consistent residential download speeds. With no annual contracts, no data caps, and straightforward bundling options for Stream TV® and Spectrum Mobile®, it is a strong option for households looking for predictable monthly service.",
+        highlights: [
+          {
+            label: "Data Policy",
+            value: "Unlimited",
+            note: "No monthly data caps or overage fees across residential internet tiers.",
+          },
+          {
+            label: "Contracts",
+            value: "None Required",
+            note: "Month-to-month flexibility with no early termination fees.",
+          },
+          {
+            label: "Equipment",
+            value: "Free Modem",
+            note: "Internet modem is included at no extra monthly charge; Advanced WiFi available.",
+          },
+          {
+            label: "Bundling",
+            value: "TV + Mobile",
+            note: "Save when bundling Internet with Spectrum Stream TV® or Spectrum Mobile®.",
+          },
+        ],
+        pros: [
+          "No annual contracts and no monthly data caps on residential internet plans.",
+          "Free Internet modem included, helping reduce recurring monthly equipment charges.",
+          "Wide residential availability with speed tiers from 100 Mbps up to 1 Gig.",
+          "Flexible bundling with Spectrum Stream TV® and Spectrum Mobile®.",
+        ],
+        cons: [
+          "Promotional pricing typically lasts 12 months before moving to standard monthly rates.",
+          "Upload speeds are lower than download speeds in most HFC service areas.",
+          "Exact plan availability and pricing vary by ZIP code and address eligibility.",
+        ],
+      }}
       sections={[
         {
           id: "spectrum-internet",
